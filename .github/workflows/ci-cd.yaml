@@ -5,7 +5,8 @@ jobs:
     runs-on: ubuntu-latest
     container: registry.yandexcloud.net/crp9b8q3fv2ihqmah34i/golang:1.27.1
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        uses: actions/checkout@v4
 
       - name: Run Unit Tests
         run: go test
